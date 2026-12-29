@@ -1,0 +1,6 @@
+langchain-chroma==1.2.0
+langchain-openai==1.8.11
+langchain-community==0.4.2
+langchain-text-splitters==1.2.0
+langchain-core==1.9.7
+python-dotenv==1.2.5

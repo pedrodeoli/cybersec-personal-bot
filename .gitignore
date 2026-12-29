@@ -1,0 +1,34 @@
+# Python
+.venv
+.env
+*.bin
+.pyvenv.cfg
+__pycache__
+.pyproject.toml
+.python-version
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# JavaScript
+node_modules
+package-lock.json
+
+
+.vscode/settings.json
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pyz
+
+output/
+db/
+batch_input*.jsonl
+.ruff_cache/
+.mypy_cache/
+.pytest_cache/
+.vscode/
